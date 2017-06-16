@@ -7,3 +7,10 @@ We thank you for supporting us and being patient with us:)
 
 
 [www.PureHeartGameStudio.com](www.PureHeartGameStudio.com)
+
+
+
+
+
+## Support us and buy PureCoins!
+If you would love to support us and help us out greatly! Feel free to purchase some PureCoins right [here!](http://pureheartgamestudio.com/buypurecoins.php)!
