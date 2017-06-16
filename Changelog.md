@@ -7,6 +7,7 @@
 * Sounds can not be heard from extremely far away now
 * Changed "Stealing from Bandits" quest now to kill bandits, so not broken anymore
 * Strength and Intelligence attributes now do something. Each strength point increases Max-Health by 5. Each intelligence point increases Max-Mana by 5.
+* Goblin Shield now faces upright
 
 **Additions**
 * WASD now moves your character as well as clicking (too many people wanted WASD back)
