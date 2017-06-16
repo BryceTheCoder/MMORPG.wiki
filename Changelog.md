@@ -3,6 +3,7 @@
 * First ever Dungeon, can talked to elf dungeon keeper in elf city
 * Changed sound to just ONE non ambient 2D sound to play constantly while game in running
 * Updated Elf Assassin drops
+* Added Elf Archer
 * Added Elf Bow
 * Added Elf Scimitar
 * Added Steel Full Helm
