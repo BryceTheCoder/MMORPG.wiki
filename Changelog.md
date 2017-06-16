@@ -1,10 +1,10 @@
 # Changelog
 
-### ALPHA v2.0
+## ALPHA v2.0
 **Fixes**
 * Hotfix to block out-of-date clients from connecting to updated server
 
-### ALPHA v1.9
+## ALPHA v1.9
 **Fixes**
 * Ambient sounds are not so damn loud now
 * Sounds can not be heard from extremely far away now
