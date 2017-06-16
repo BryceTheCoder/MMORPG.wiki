@@ -7,6 +7,7 @@
 * Added Elf Bow
 * Added Elf Scimitar
 * Added Steel Full Helm
+* Added new skill "Combustion" to Sorcerer class
 
 
 ## ALPHA v2.1
