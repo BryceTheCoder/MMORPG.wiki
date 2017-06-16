@@ -10,6 +10,7 @@
 **Additions**
 * Added more administrative commands for us
 * New Elf city (not yet any monsters/npc in yet)
+* Added 2 more Goblin Fighters in starting area near Churchton
 
 **Removal**
 * blah
