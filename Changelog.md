@@ -13,8 +13,7 @@
 * Added 2 more Goblin Fighters in starting area near Churchton
 
 **Removal**
-* blah
-* and bllah
+* Nothing
 
 **Other**
 * Buffed Rock Golem
