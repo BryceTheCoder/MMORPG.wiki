@@ -1,4 +1,9 @@
 # Changelog
+## ALPHA v2.2 (not out yet)
+* First ever Dungeon, can talked to elf dungeon keeper in elf city
+* Changed sound to just ONE non ambient 2D sound to play constantly while game in running
+* 
+
 
 ## ALPHA v2.1
 * Ambient sounds now play again
