@@ -8,6 +8,7 @@
 * Added Elf Scimitar
 * Added Steel Full Helm
 * Added new skill "Combustion" to Sorcerer class
+* Projectiles now have a cool trail effect behind them
 
 
 ## ALPHA v2.1
