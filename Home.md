@@ -6,8 +6,6 @@ We thank you for supporting us and being patient with us:)
 
 
 
-[www.PureHeartGameStudio.com](www.PureHeartGameStudio.com)
-
 
 
 
