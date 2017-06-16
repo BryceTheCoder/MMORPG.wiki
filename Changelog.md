@@ -9,6 +9,7 @@
 * Strength and Intelligence attributes now do something. Each strength point increases Max-Health by 5. Each intelligence point increases Max-Mana by 5.
 
 **Additions**
+* WASD now moves your character as well as clicking (too many people wanted WASD back)
 * Added more administrative commands for us
 * New Elf city (not yet any monsters/npc in yet)
 * Added 2 more Goblin Fighters in starting area near Churchton
