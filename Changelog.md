@@ -1,5 +1,8 @@
 # Changelog
 
+### ALPHA v2.0
+**Fixes**
+* Hotfix to block out-of-date clients from connecting to updated server
 
 ### ALPHA v1.9
 **Fixes**
