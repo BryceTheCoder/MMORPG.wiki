@@ -1,4 +1,13 @@
 # Changelog
+
+## ALPHA v2.3
+* Hotfix! Turned fog back on (oops!)
+* Nerfed Goblin BattleAxe crit chance
+* Buffed Elf scimitar crit chance
+* Now shows how many players online when you first login
+* Cabbages now give potentially more than 1 each drop
+
+
 ## ALPHA v2.2
 * First ever Dungeon, can talked to elf dungeon keeper in elf city
 * Changed sound to just ONE non ambient 2D sound to play constantly while game in running
