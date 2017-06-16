@@ -6,6 +6,7 @@
 * Buffed Elf scimitar crit chance
 * Now shows how many players online when you first login
 * Cabbages now give potentially more than 1 each drop
+* Added tress near elf city
 
 
 ## ALPHA v2.2
