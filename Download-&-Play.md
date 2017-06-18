@@ -1,5 +1,5 @@
 ## How to Download
- You can download the updater which should keep you up-to-date with all our patches (manually, not automatically) [right here.](https://mega.nz/#!89BlzSDT!G8MEKLl9Fbc7yzEgoKkXC228T4VHQ21BlBSatkWboPk)
+ You can download the updater which should keep you up-to-date with all our patches (manually, not automatically) [right here.](https://www.dropbox.com/s/v7ss7a23j7ive82/MMORPG%20Updater.exe?dl=0)
 
 
 ## How to Install
