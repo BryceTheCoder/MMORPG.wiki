@@ -1,5 +1,10 @@
 # Changelog
 
+## ALPHA v2.4 (not released yet)
+* Taking a step back in development to see the big picture of our game...
+* Might rechange a HUGE part of the game, to incorporate an entire story into the game to make it a true Role-Playing game.
+
+
 ## ALPHA v2.3
 * Hotfix! Turned fog back on (oops!)
 * Nerfed Goblin BattleAxe crit chance
